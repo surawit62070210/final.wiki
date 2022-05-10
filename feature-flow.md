@@ -2,6 +2,7 @@
 ### Link ของ Flow ที่เลือก 
 * [[https://new.reg.kmitl.ac.th/admission/#/undergraduate/explore]]
 ### User Flow
+<img src="https://scontent.fbkk22-2.fna.fbcdn.net/v/t1.15752-9/278955771_396016765869332_6786075014113094253_n.png?_nc_cat=106&ccb=1-6&_nc_sid=ae9488&_nc_ohc=OuhBFGeuZFcAX9odGMJ&_nc_ht=scontent.fbkk22-2.fna&oh=03_AVIYMNx81-bqQbaWeNXVd1USRE9fElCAkRbgB2twnQ401g&oe=62A00959" width="800"/> <br/>
 * User สามารถ ค้นหาหลักสูตรที่เปิดได้
 * User สามารถดู ผลการค้นหาได้
 
